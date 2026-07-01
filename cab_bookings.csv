@@ -1,0 +1,16 @@
+Booking_ID,Passenger_Name,Pickup,Dropoff,Distance_km,Duration_min,Fare,Vehicle_Type,Payment_Method,Booking_Status
+CAB-1001,Alex Morgan,Downtown,Airport,18,30,450,Sedan,Card,Completed
+CAB-1002,Sophia Lin,Westside,Tech Park,8,15,220,Hatchback,Cash,Completed
+CAB-1003,Marcus Vance,Grand Station,City Mall,5,12,150,Auto,UPI,Completed
+CAB-1004,Emma Watson,Hotel Regency,Museum,6,14,180,Sedan,Card,Cancelled
+CAB-1005,John Smith,Airport,Railway Station,22,40,650,SUV,UPI,Completed
+CAB-1006,Olivia Brown,Bus Stand,Hospital,10,20,280,Hatchback,Cash,Ongoing
+CAB-1007,Liam Davis,University,Shopping Mall,7,16,210,Auto,UPI,Pending
+CAB-1008,Ava Wilson,City Mall,Airport,16,28,430,Sedan,Card,Completed
+CAB-1009,Noah Taylor,Downtown,Hospital,9,18,250,Hatchback,Cash,Completed
+CAB-1010,Isabella Moore,Tech Park,Airport,14,25,390,SUV,UPI,Completed
+CAB-1011,James Anderson,Railway Station,University,12,24,320,Sedan,Card,Pending
+CAB-1012,Mia Thomas,Museum,Downtown,4,10,120,Auto,Cash,Completed
+CAB-1013,Ben Carter,Hospital,Airport,20,35,580,SUV,UPI,Completed
+CAB-1014,Charlotte Hall,Bus Stand,Tech Park,11,22,300,Hatchback,Card,Cancelled
+CAB-1015,Lucas Green,Shopping Mall,Downtown,9,17,240,Sedan,Cash,Completed
